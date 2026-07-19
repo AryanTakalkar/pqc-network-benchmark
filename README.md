@@ -71,5 +71,5 @@ added once the DOI is assigned).
 
 ## License
 
-Code: MIT License (suggested — set explicitly before publishing the repo).
-Data: CC-BY 4.0 (suggested).
+Code: MIT License
+Data: CC-BY 4.0
